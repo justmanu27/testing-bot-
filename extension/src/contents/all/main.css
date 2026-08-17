@@ -1,0 +1,144 @@
+#bottest.overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Semi-transparent black */
+  pointer-events: none !important; /* Disables user interaction */
+  z-index: 2147483647 !important; /* Ensures overlay is on top */
+}
+
+#bottest.overlay > .overlay-label {
+  position: absolute !important;
+  top: 20px !important;
+  left: 20px !important;
+  display: inline-block !important;
+  background-color: #D6E6F7 !important;
+  color: black !important;
+  border: 2px solid #388AEB !important;
+  font-family: 'Poppins', sans-serif !important; /* Set the font to Poppins */
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  font-size: 16px !important;
+}
+
+#bottest_recordPanel {
+  display: flex !important;
+  width: 330px !important;
+  height: 30px !important;
+  border-radius: 6px !important;
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.3) !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  background-color: #fff !important;
+  color: black !important;
+  font-family: 'Poppins', sans-serif !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  outline: none !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  user-select: none !important;
+  cursor: grab !important;
+}
+
+#bottest_recordPanel:active {
+  cursor: grabbing !important;
+}
+
+#bottest_recordPanel > span.bottest-logo {
+  height: 30px !important;
+  width: 30px !important;
+  background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAR+SURBVHgBvVdfaFtVGP+dm8abtN1abNfZsbXJg5sTxaYDcSJ23YtPwyqC/0AGRRR8WBFfHEINIn0Ss4eBFQfV4RxsgmW6R5MWNydspsJsmdloSmsCtVubZvlzU5Oz89303ma55yZ3W9kPLveec75zft/5vu9+5zsMDhGd5a0eT2YAcPVxznqAkg9greVRvgIoccb5FBRXJJ93jwf8bMXJuqyewEwy5xOERwTh4Q1CIJvVkMkV9O9tbVusC3OMoYDgXr83jvtRgHbsduc+VRQit+Lo52cwt3BT/+7a1Y6Ro6/ZrMRDmuYN2llEkXXSrlU1H7UjJxi7J+SENezBhmitmdmcz5ECVxdu93COsPi0TCCz//jzZbz0QgCJ+Tmz/7+bad0ik79f02Uk8HEVYVrbol5lo+xvOfn0PwmMfhfGkiCL/XYc3b1v4pHGRy1M7SIe3n+nH3t374AEcaahvzIuTAXI52QqGTntjMgNLN6YQGvn01IFDLwnlHhx/x6pEprmCRgxYbqAAk5GTuatJCe0dT2Lejh59qIZpFUQ8ZUbNhq6AmR6u4Ab/TZs6XO5vTV3T6BYOHnmgs0oGzKC0rDAsExsbn4JM7EE7hczIm7okYGr5Q2zdd8vVw6Sz8n0RG63gFPse8aP7p1terKqjAnO+Uqh4PU3uN35gcoJRrRvFq78Nas/hG6RsEgZAmNMpPb8y4rLhT48JFhyRAkHlPLBsgFZXt8sVK/NGe9h04nscuUhQ6BkQzFw6rKG+eUSHgTtzQoG96tobFRN85sKiDhoqCbXJwlNs6wJ/5ayUFrKfVtUhsc7GvBYi6smYTJVRHR+zWzfEg9r8aJ7u3UexUGD3ULXFovmd6cgPf5GCzq3KnCC5GoJH5xO6coQyIpPbJcrrpSLCSuWbm+YfvD5RsfkusJC9kh/k9m2cyO5QKFKRjaYLXDzu3eXW38nFlfx4cg5fHX6kkX++3NRvPvJWV2GsLujtqsIjCGuMCbKKIc4JUgif9zA1xIFvjgxgStXF6RjdhB/4JRSRHHC6YR0RsNmQlEQUdbyTT/ZxUE13joUwB7/Nv0tG9vRsRWHDj4Jp8jnPeMNdC5PJ/JjQomhehOI/Icv35aOfTTYpz9OIQqfMeLWQ1tj/Fgt4eRqEfeKZKp2AiuIipneugKBTiqRWMhO+MSFLO4V31ysMafEQoH1ssxMRJqmBsWxTCejr1r+T5HZXh29hdf3edGsbpSRvV1uPUkZoMQzGSvgl781xBb/t6OPa2tq0GiYCpA/oslcv2pTlFJ2C4UzltWGDjbpipUVkMvcRS6K0so7wl3pjVxRKhVfIUE4ROjXDD47nzbTbi1yWjtQdVOynAVP7WyeIkus5uSWkOG8MDkdQHRYyZDKltZ33hyvHpMmeLJEbAkBkSptA7Ma5KLJ6wVLv7gjhmLXU4GAzR2x7uX0uZGkDy6XKFrZYTiEOEVWRKUzxkvFY5c+7ozXkq2rgIEDw7OteU/TAEQJx8B6xF/uE5NbTULhYw66nisRTzo9Hgn6HWXXO3SU7InaEFi3AAAAAElFTkSuQmCC');
+  background-position: center !important;
+  background-size: cover !important;
+  background-color: #D6E6F7 !important;
+  cursor: grab !important;
+}
+
+#bottest_recordPanel > span.bottest-logo:active {
+  cursor: grabbing !important;
+}
+
+#bottest_recordPanel > button {
+  height: 30px !important;
+  width: 150px !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  cursor: pointer !important;
+  font-family: 'Poppins', sans-serif !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  outline: none !important;
+  font-size: 14px !important;
+  font-weight: normal !important;
+  font-weight: 500 !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+}
+
+#bottest_recordPanel > button.bottest-stop {
+  background-color: #388AEB !important;
+  border-color: #388AEB !important;
+  border-top-left-radius: 6px !important;
+  border-bottom-left-radius: 6px !important;
+  color: #fff !important;
+}
+#bottest_recordPanel > button.bottest-stop:hover {
+  background-color: #3683e0 !important;
+}
+#bottest_recordPanel > button.bottest-stop:active {
+  background-color: #337dd6 !important;
+}
+
+#bottest_recordPanel > button.bottest-cancel {
+  background-color: #FDFCFA !important;
+  border-color: #D9D9D9 !important;
+  border-top-right-radius: 6px !important;
+  border-bottom-right-radius: 6px !important;
+  color: black !important;
+  font-weight: normal !important;
+}
+#bottest_recordPanel > button.bottest-cancel:hover {
+  background-color: #f8f8f8 !important;
+}
+#bottest_recordPanel > button.bottest-cancel:active {
+  background-color: #f0f0f0 !important;
+}
+
+#bottest_savePanel {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Semi-transparent black */
+  pointer-events: none !important; /* Disables user interaction */
+  z-index: 2147483647 !important; /* Ensures overlay is on top */
+}
+
+#bottest_savePanel > .overlay-label {
+  position: absolute !important;
+  top: 20px !important;
+  right: 175px !important;
+  display: flex !important;
+  align-items: center !important;
+  background-color: #D6E6F7 !important;
+  color: black !important;
+  border: 2px solid #388AEB !important;
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  font-size: 16px !important;
+  font-family: 'Poppins', sans-serif !important; /* Set the font to Poppins */
+  z-index: 2147483647 !important; /* Ensures overlay is on top */
+}
+
+#bottest_savePanel > .overlay-arrow {
+  padding-left: 5px !important;
+  width: 16px !important; /* Adjust based on your SVG size */
+  height: 16px !important; /* Adjust based on your SVG size */
+}

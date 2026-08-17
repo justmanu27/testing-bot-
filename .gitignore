@@ -1,0 +1,76 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+extension/extension/
+
+# Next.js
+.next/
+.vercel
+.contentlayer
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+
+# Package manager
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Misc
+*.pem
+*.local
+
+# Local Storage
+puppeteer/storage/
+
+# Data Migration Exports
+migration_scripts/**/export_data/
+migration_scripts/**/*.jsonl
+migration_scripts/**/manifest.json

@@ -1,0 +1,16 @@
+{
+  "suite_id": "suite-123",
+  "test_id": "test-456",
+  "variant_id": "variant-789",
+  "environment_id": "env-abc",
+  "suite_run_id": "sr-def",
+  "test_run_id": "tr-ghi",
+  "variant_run_id": "vr-jkl",
+  "actor": {
+    "id": "user-001",
+    "org_id": "org-001"
+  },
+  "initiation_type": "manual",
+  "iteration_number": 1,
+  "concurrency_limit": 5
+}

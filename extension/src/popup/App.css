@@ -1,0 +1,266 @@
+@import "./variables.css";
+@import "./font.css";
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif !important;
+}
+
+body {
+  width: 600px;
+  height: 360px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+button {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 152%;
+  color: var(--text-color);
+}
+
+p {
+  font-size: 12px;
+  text-align: center;
+  line-height: 178%;
+  color: var(--text-color);
+}
+
+a {
+  text-decoration: none;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.splash {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  pointer-events: none;
+  background-color: var(--header-color);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+  gap: 12px;
+  width: 100%;
+}
+
+.main {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main:has(> .dashboard) {
+  padding: 16px 24px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-end {
+  justify-content: end;
+}
+
+.gap-6 {
+  gap: 6px;
+}
+.gap-8 {
+  gap: 8px;
+}
+.gap-12 {
+  gap: 12px;
+}
+.gap-16 {
+  gap: 16px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.center-v {
+  margin: 0 auto;
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mb-8 {
+  margin-bottom: 8px;
+}
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.15);
+  border: 3px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar {
+  background: rgba(0, 0, 0, 0.05);
+  width: 14px;
+}
+body[dark] ::-webkit-scrollbar-thumb {
+  background: rgba(253, 252, 250, 0.15);
+  border: 3px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+}
+
+body[dark]::-webkit-scrollbar {
+  background: rgba(253, 252, 250, 0.05);
+  width: 14px;
+}
+
+body[dark] .ant-select-disabled .ant-select-selector {
+  background: rgba(253, 252, 250, 0.04) !important;
+}
+body[dark] .ant-select-selector {
+  background: transparent !important;
+  border-color: rgba(253, 252, 250, 0.15) !important;
+}
+body[dark] .ant-select-arrow svg {
+  fill: rgba(253, 252, 250, 0.15);
+}
+
+body[dark] .ant-select-selection-item,
+body[dark] .ant-select-selection-placeholder {
+  color: var(--text-color);
+}
+
+body[dark] .ant-select-open .ant-select-selection-item {
+  color: rgba(253, 252, 250, 0.8);
+}
+
+body[dark] .ant-select-disabled .ant-select-selection-placeholder {
+  color: rgba(253, 252, 250, 0.15) !important;
+}
+body[dark] .ant-tooltip-inner {
+  color: var(--bg-color) !important;
+}
+
+body:not([dark]) .ant-select-selector .ant-select-selection-placeholder {
+  color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.dashboard-menu .ant-dropdown-arrow {
+  right: 4px !important;
+}
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.disabled {
+  pointer-events: none;
+  cursor: not-allowed;
+}
+.transition {
+  transition: all 0.5s ease-in-out;
+}
+.transition-child-path path {
+  transition: all 0.3s ease-in-out;
+}
+
+.hoverPrimary:hover path {
+  stroke: var(--primary-color);
+}
+
+.skeleton {
+  animation: skeleton-loading 1s linear infinite alternate;
+}
+
+.skeleton.circleInMiddle::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: var(--bg-color);
+  z-index: 1;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-color: lighten(var(--skeleton-color), 10%);
+  }
+  100% {
+    background-color: var(--skeleton-color);
+  }
+}
+
+.overflow-x-auto {
+  overflow-x: auto;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.grow {
+  flex-grow: 1;
+}

@@ -1,0 +1,46 @@
+.tour {
+  position: absolute;
+  background: var(--bg-color);
+  border-radius: 6px;
+  box-shadow: 0px 9px 28px 8px rgba(0, 0, 0, 0.05),
+    0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 6px 16px 0px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  display: flex;
+  width: 320px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  transition: all 0.5s ease-in-out;
+}
+
+.tour-tooltip {
+  position: absolute;
+  border-top: 8px solid var(--bg-color);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  z-index: 1;
+  transition: all 0.5s ease-in-out;
+}
+
+.tour h2 {
+  color: var(--text-color);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.tour p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 157.143%;
+}
+
+.closeIcon {
+  margin-left: auto;
+  cursor: pointer;
+}
+
+body[dark] .closeIcon path {
+  fill: #fdfcfa;
+  opacity: 0.5;
+}

@@ -1,0 +1,9 @@
+.dashboard {
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  flex: 1 1 0;
+  width: 100%;
+}

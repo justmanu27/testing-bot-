@@ -1,0 +1,81 @@
+{
+  "events": [
+    {
+      "type": "mutation",
+      "deltaSum": 500
+    },
+    {
+      "type": "click",
+      "elementPath": [
+        {
+          "selectors": [
+            "#chat-input",
+            "[data-testid='chat-input']",
+            "textarea.chat-input"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "keydown",
+      "elementPath": [
+        {
+          "selectors": [
+            "#chat-input",
+            "[data-testid='chat-input']"
+          ]
+        }
+      ],
+      "content": "Hello, how are you?"
+    },
+    {
+      "type": "keyup",
+      "elementPath": [
+        {
+          "selectors": [
+            "#chat-input",
+            "[data-testid='chat-input']"
+          ]
+        }
+      ],
+      "content": "Hello, how are you?",
+      "rawData": {
+        "key": "?"
+      }
+    },
+    {
+      "type": "mutation",
+      "deltaSum": 1000
+    },
+    {
+      "type": "click",
+      "elementPath": [
+        {
+          "selectors": [
+            "#send-button",
+            "[data-testid='send-button']",
+            "button.send-btn"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mutation",
+      "deltaSum": 2000
+    },
+    {
+      "type": "keyup",
+      "elementPath": [
+        {
+          "selectors": [
+            "#chat-input"
+          ]
+        }
+      ],
+      "content": "Tell me a joke",
+      "rawData": {
+        "key": "Enter"
+      }
+    }
+  ]
+}

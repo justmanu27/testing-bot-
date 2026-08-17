@@ -1,0 +1,8 @@
+.header {
+  display: grid;
+  padding: 12px 24px;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  align-self: stretch;
+  background: var(--header-color);
+}

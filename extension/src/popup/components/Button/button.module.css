@@ -1,0 +1,33 @@
+.primary {
+  padding: 0 16px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+}
+.primary:hover {
+  background-color: #60a1ef !important;
+  color: white !important;
+}
+
+.secondary {
+  transition: all 0.2s ease-in-out;
+  padding: 0 16px;
+  background: transparent;
+  color: var(--text-color) !important;
+}
+.secondary:hover {
+  color: #60a1ef !important;
+}
+
+.secondary svg {
+  transition: all 0.2s ease-in-out;
+}
+.secondary path {
+  transition: all 0.2s ease-in-out;
+  stroke: var(--text-color) !important;
+}
+
+.secondary:hover path {
+  stroke: #60a1ef !important;
+  transition: inherit;
+}

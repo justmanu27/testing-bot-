@@ -1,0 +1,16 @@
+body {
+  --primary-color: rgb(56, 138, 235);
+  --bg-color: rgb(253, 252, 250);
+  --header-color: rgb(214, 230, 247);
+  --text-color: rgb(33, 36, 39);
+  --border-color: rgba(0, 0, 0, 0.06);
+  --skeleton-color: hsl(200, 20%, 80%);
+}
+
+body[dark] {
+  --bg-color: rgb(33, 36, 39);
+  --header-color: rgb(49, 79, 143);
+  --text-color: #fdfcfa;
+  --border-color: rgba(253, 252, 250, 0.06);
+  --skeleton-color: hsl(0, 0%, 10%);
+}

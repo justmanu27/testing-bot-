@@ -1,0 +1,23 @@
+.test {
+  display: flex;
+  padding: 8px 12px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+.test button {
+  cursor: pointer;
+}
+
+.test button path {
+  stroke: var(--text-color);
+}
+
+.test svg {
+  margin-left: 0;
+}
+.test p {
+  font-size: 16px;
+  line-height: 150%;
+}

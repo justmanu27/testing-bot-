@@ -1,0 +1,13 @@
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+}
+body[dark] .dot {
+  background-color: rgba(253, 252, 250, 0.15);
+}
+
+.dot.current {
+  background-color: var(--primary-color) !important;
+}

@@ -1,0 +1,449 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.rt-SelectTrigger:where(.rt-variant-surface):where(:disabled) {
+  background-color: #fff !important;
+}
+
+.rt-BaseDialogContent {
+  padding: 0 !important;
+  font-family: "Poppins", sans-serif !important;
+}
+.rt-BaseDialogScrollPadding {
+  padding: 0 !important;
+}
+
+.rt-TableRoot:where(.rt-variant-surface) :where(.rt-TableRootTable) :where(.rt-TableHeader) {
+  --table-row-background-color: #fdfcfa !important;
+}
+
+.TooltipArrow {
+  fill: black;
+}
+
+.rt-TableRootTable {
+  font-family: "Poppins";
+}
+
+.rt-Heading {
+  font-family: "Poppins", sans-serif !important;
+}
+.TooltipContent {
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-size: 14px;
+  color: #ffff;
+  background-color: black;
+  box-shadow: hsl(206 22% 7% / 35%) 0px 10px 38px -10px, hsl(206 22% 7% / 20%) 0px 10px 20px -15px;
+  user-select: none;
+  font-family: "Poppins", sans-serif;
+}
+
+.rt-SelectItem {
+  font-family: "Poppins", sans-serif !important;
+}
+.cl-userButton-root {
+  font-family: "Poppins", sans-serif !important;
+}
+.cl-organizationSwitcher-popover {
+  font-family: "Poppins", sans-serif !important;
+}
+.cl-organizationSwitcher-root {
+  font-family: "Poppins", sans-serif !important;
+}
+.cl-userButtonPopoverMain {
+  font-family: "Poppins", sans-serif !important;
+}
+.cl-userPreviewMainIdentifier__userButton {
+  font-family: "Poppins", sans-serif !important;
+}
+
+.rt-BaseButton {
+  font-family: "Poppins", sans-serif !important;
+}
+
+#app-header {
+  transition: all 500ms ease-in-out;
+}
+
+#app-header.scrolled {
+  top: 10px !important;
+  max-width: 996px !important;
+  box-shadow: 0 0 2px #5f4a2e14, 0 3px 3px #5f4a2e0a, 0 5px 6px #5f4a2e0a, 0 20px 32px -12px #5f4a2e14;
+  border-radius: 10px;
+  padding: 15px 24px !important;
+}
+
+#app-header.scrolled .mobile-divider {
+  width: 0;
+}
+
+.mobile-divider {
+  width: 0;
+}
+
+#app-header.scrolled .logo-img {
+  position: relative;
+  width: 32px !important;
+}
+#app-header.scrolled .nav-wrapper::after {
+  content: "";
+  position: absolute;
+  left: -33px;
+  height: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  background: #00000050;
+}
+
+@media (max-width: 1024px) {
+  #app-header.scrolled .nav-wrapper::after {
+    left: -20px;
+  }
+}
+
+.header-signup-btn {
+  background: linear-gradient(93.32deg, #4596f5 0%, #176fd6 101.05%);
+}
+
+.mobile-nav-footer > a,
+.mobile-nav-footer > button {
+  box-shadow: 0 1px 2px #d1cdc780, 0 3px 3px #d1cdc74d, 0 -2px #f0f0ef inset, 0 0 0 1px #f0f0ef;
+  transition: background-color 0.45s cubic-bezier(0.6, 0.6, 0, 1), box-shadow 0.45s cubic-bezier(0.6, 0.6, 0, 1),
+    transform 0.45s cubic-bezier(0.6, 0.6, 0, 1), opacity 0.45s cubic-bezier(0.6, 0.6, 0, 1);
+}
+
+.mobile-nav-footer > a.signup {
+  box-shadow: 0 1px 1px #388aeb1f, 0 1.50259px 3px #388aeb3d, 0 4px 8px #388aeb52, 0 12px 24px -6px #388aeb66,
+    0 -2px #388aeb inset;
+}
+
+.item-wrapper {
+  transition: background-color 0.45s cubic-bezier(0.6, 0.6, 0, 1), transform 0.45s cubic-bezier(0.6, 0.6, 0, 1),
+    opacity 0.45s cubic-bezier(0.6, 0.6, 0, 1), filter 0.45s cubic-bezier(0.6, 0.6, 0, 1);
+}
+
+.mobile-header-item.opened:nth-child(1) > .item-wrapper {
+  transition-delay: 0.25s;
+}
+
+.mobile-header-item.opened:nth-child(2) > .item-wrapper {
+  transition-delay: 0.3s;
+}
+
+.mobile-header-item.opened:nth-child(3) > .item-wrapper {
+  transition-delay: 0.35s;
+}
+
+.mobile-header-item.opened:nth-child(4) > .item-wrapper {
+  transition-delay: 0.4s;
+}
+
+.mobile-header-item.opened:nth-child(5) > .item-wrapper {
+  transition-delay: 0.45s;
+}
+
+.lottie-wrapper > div {
+  cursor: default !important;
+}
+
+.howitworks-card {
+  box-shadow: 18px 14px 29.7px 0px #5683b81a;
+}
+
+.btn-gradient {
+  background: linear-gradient(93.32deg, #4596f5 0%, #176fd6 101.05%);
+}
+
+.learn-more-card {
+  background: linear-gradient(180deg, #f3f8fc 0%, #cbe3f8 100%);
+}
+
+.contact-card {
+  box-shadow: 18px 14px 29.7px 0px #5683b81a;
+}
+
+.bg-pricing-card {
+  background: linear-gradient(180deg, #f3f8fc 0%, #cbe3f8 100%);
+}
+
+.vertical-rl {
+  writing-mode: unset;
+  transform: rotate(0deg);
+}
+
+@media screen and (max-width: 768px) {
+  .vertical-rl {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  #app-header.scrolled {
+    padding: 8px 24px;
+  }
+  #app-header.scrolled .mobile-divider {
+    width: 2px;
+  }
+}
+
+.cl-internal-1eekank {
+  white-space: nowrap;
+  display: flex;
+  width: 100%;
+  position: absolute;
+  left: 30px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.cl-internal-u72jx4:focus {
+  box-shadow: none;
+  transition: none;
+}
+.rt-SelectTrigger:where(.rt-variant-surface) {
+  background-color: transparent !important;
+}
+
+.cl-navbar {
+  font-family: "Poppins", sans-serif;
+}
+
+.cl-scrollBox {
+  font-family: "Poppins", sans-serif;
+}
+
+/* #wrapper {
+  margin: 0;
+  padding: 0;
+} */
+
+/* .check {
+} */
+/* .apexcharts-canvas {
+  height: 100% !important;
+} */
+
+.apexcharts-boxPlot-series.apexcharts-plot-series .apexcharts-series path {
+  stroke: #46c4fa !important;
+}
+
+.apexcharts-marker {
+  stroke: #46c4fa !important;
+}
+
+.main-content {
+  width: calc(100% - 260px);
+}
+@media (max-width: 1023px) {
+  .main-content {
+    width: 100%;
+  }
+}
+.barchart .apexcharts-tooltip-text-y-label {
+  display: none !important;
+}
+.mainContainer {
+  min-height: calc(100vh) !important;
+}
+.container {
+  height: calc(100% - 4rem);
+}
+
+/* .apexcharts-active{
+  opacity: 1;
+} */
+
+@keyframes slideDown {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+.AccordionContent {
+  overflow: hidden;
+}
+
+.AccordionContent[data-state='open'] {
+  animation: slideDown 300ms cubic-bezier(0.87, 0, 0.13, 1);
+}
+
+.AccordionContent[data-state='closed'] {
+  animation: slideUp 300ms cubic-bezier(0.87, 0, 0.13, 1);
+}
+
+.DropdownMenuContent,
+.DropdownMenuSubContent {
+	min-width: 220px;
+	background-color: white;
+	border-radius: 6px;
+	padding: 5px;
+	box-shadow:
+		0px 10px 38px -10px rgba(22, 23, 24, 0.35),
+		0px 10px 20px -15px rgba(22, 23, 24, 0.2);
+	animation-duration: 400ms;
+	animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+	will-change: transform, opacity;
+}
+.DropdownMenuContent[data-side="top"],
+.DropdownMenuSubContent[data-side="top"] {
+	animation-name: slideDownAndFade;
+}
+.DropdownMenuContent[data-side="right"],
+.DropdownMenuSubContent[data-side="right"] {
+	animation-name: slideLeftAndFade;
+}
+.DropdownMenuContent[data-side="bottom"],
+.DropdownMenuSubContent[data-side="bottom"] {
+	animation-name: slideUpAndFade;
+}
+.DropdownMenuContent[data-side="left"],
+.DropdownMenuSubContent[data-side="left"] {
+	animation-name: slideRightAndFade;
+}
+
+.DropdownMenuItem,
+.DropdownMenuCheckboxItem,
+.DropdownMenuRadioItem,
+.DropdownMenuSubTrigger {
+	line-height: 1;
+	border-radius: 3px;
+	display: flex;
+	align-items: center;
+	height: 25px;
+	padding: 0 5px;
+	position: relative;
+	padding-left: 5px;
+	user-select: none;
+	outline: none;
+}
+.DropdownMenuItem[data-disabled],
+.DropdownMenuCheckboxItem[data-disabled],
+.DropdownMenuRadioItem[data-disabled],
+.DropdownMenuSubTrigger[data-disabled] {
+	pointer-events: none;
+}
+.DropdownMenuItem[data-highlighted],
+.DropdownMenuCheckboxItem[data-highlighted],
+.DropdownMenuRadioItem[data-highlighted],
+
+.DropdownMenuLabel {
+	padding-left: 25px;
+	line-height: 25px;
+}
+
+.DropdownMenuSeparator {
+	height: 1px;
+	margin: 5px;
+}
+
+.DropdownMenuItemIndicator {
+	position: absolute;
+	left: 0;
+	width: 25px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.DropdownMenuArrow {
+	fill: white;
+}
+
+.IconButton {
+	font-family: inherit;
+	border-radius: 100%;
+	height: 35px;
+	width: 35px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background-color: white;
+	box-shadow: 0 2px 10px var(--black-a7);
+}
+.IconButton:focus {
+	box-shadow: 0 0 0 2px black;
+}
+
+.RightSlot {
+	margin-left: auto;
+	padding-left: 20px;
+}
+[data-highlighted] > .RightSlot {
+	color: white;
+}
+
+@keyframes slideUpAndFade {
+	from {
+		opacity: 0;
+		transform: translateY(2px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes slideRightAndFade {
+	from {
+		opacity: 0;
+		transform: translateX(-2px);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@keyframes slideDownAndFade {
+	from {
+		opacity: 0;
+		transform: translateY(-2px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes slideLeftAndFade {
+	from {
+		opacity: 0;
+		transform: translateX(2px);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+/* Custom Toast Styling */
+/* Main toast text size */
+.Toastify__toast-body {
+  font-size: 14px; /* Adjust this value to change the text size */
+  line-height: 1.5;
+}
